@@ -7,7 +7,7 @@ Each battle consists of two repetitive phases: **attack** and **defence**.
 * While attacking, try to guess what part of the boss to attack and not hit the defended part, which is chosen randomly by the boss. 
 * While defending, try to predict what part boss is about to attack, so you will defend it and ignore the damage
 
-You and bosses have 3 stats - **Health**, **Attack** and **Armor **.If boss'es health goes down to zero, you will progress to the new level and choose one of three random upgrades, that will increase your stats.
+You and bosses have 3 stats - **Health**, **Attack** and **Armor**.If boss'es health goes down to zero, you will progress to the new level and choose one of three random upgrades, that will increase your stats.
 * The more health you have, the more damage you can sustain. 
 * The more attack you have, the more damage you can deal with each hit. 
 * The more armor you have, the less damage you recieve, when enemy hits you.
