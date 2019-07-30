@@ -1,5 +1,7 @@
 # Welcome to the wiki page of the BosJS game!
 
+![Logo Banner!](https://i.ibb.co/m6dH5Jc/banner-logo.jpg)
+
 ### To start of, here what the BosJS is:
 BosJS is a little JavaScript written game, where you, as a hero, have to fight numerous bosses and upgrade yourself!
 
