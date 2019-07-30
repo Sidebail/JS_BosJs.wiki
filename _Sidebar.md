@@ -1,1 +1,1 @@
-Check
+Make sure to compete for the first place on leaderboards!
