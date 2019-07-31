@@ -7,4 +7,4 @@ Gameover Screen viewed on Mobile <br>
 ![Gameover Mobile](https://i.ibb.co/T2fWFJz/gameover-mobile.png)
 
 Leaderboard Screen <br>
-https://i.ibb.co/NjyTjTt/leaderboard.png
+![Leaderboard](https://i.ibb.co/NjyTjTt/leaderboard.png)
