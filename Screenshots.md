@@ -1,7 +1,7 @@
 These are some screenshots of the game.
 
 Background Image
-![Background](https://ibb.co/bvmdT9n)
+![Background](https://i.ibb.co/1XQ21Wx/background.png)
 
 Gameover Screen viewed on Mobile
-![Gameover Mobile](https://ibb.co/6wMXfG6)
+![Gameover Mobile](https://i.ibb.co/T2fWFJz/gameover-mobile.png)
